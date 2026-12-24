@@ -1,6 +1,7 @@
 # LufeiAI 路飞AI 官方指南：ChatGPT Plus / Codex 接码与 Gemini Pro 学生认证全解
 
-> **认准 LufeiAI 路飞AI 唯一官方主站**：**[https://lufeiai.shop/](https://lufeiai.shop/)**（谨防仿冒站，如 `lufeiai.online` 与本站无任何关联）
+> **Official Website / 唯一官方主站**: [LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/) — 请认准唯一 `.shop` 官方后缀，谨防 `.online` 等同名非官方仿冒站  
+> 核心入口：[ChatGPT Plus 官方直充](https://lufeiai.shop/product/shop-catfk-lufei-1w66o1) · [Codex 美区实卡接码教程](https://lufeiai.shop/articles/chatgpt-to-codex-complete-guide) · [Gemini 学生认证 13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors)
 
 不会选套餐？Codex 桌面端登录一直卡在海外手机号验证收不到码？Google Gemini Pro 学生认证遇到表单空白、提示「无法享受此优惠」或日区只显示 JP¥1,280 刷不出 JP¥720（约 30 元/月）5TB Pro？
 
