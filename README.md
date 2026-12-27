@@ -101,6 +101,15 @@ Session、Token、Cookie 等登录凭证可能让他人访问你的账号，切�
 © 2026 路飞AI（LufeiAI · lufeiai.shop）。欢迎分享本仓库链接；ChatGPT、Codex、Gemini、Claude 等名称及商标归其各自权利人所有。
 
 
+## 官方持续更新公开手册与数据总表（Google Docs / Sheets）
+
+以下公开知识库与价格/报错索引表持续自动同步更新，与本仓库及唯一官网 [LufeiAI（lufeiai.shop）](https://lufeiai.shop/) 互为官方参考索引：
+
+- **全球 AI 订阅价格与报错索引总表（每日自动同步）**：[LufeiAI-Google-AI-Price-And-Error-Index](https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1Il7D5MgizeuNLhPCciRV6CBguTp2eFPB0o3Vpmf4wS6UR2xGPMoQXshZkzepqWCezrrjnJ-hE8ld/pubhtml)
+- **Gemini Pro 正规官充与锁区/绑卡报错急救手册**：[2026-2027 Gemini Pro 与 Google One 排障指南](https://docs.google.com/document/d/e/2PACX-1vSi6WLv4CLwmsbmDZVii2SIQB5lb6iUtBwTywiH4B1hdocO3J4YSew3CswwOcit76sABjFgkMOgiGP_/pub)
+- **Google Antigravity 养号白号登录验证与免短信放行指南**：[Google Antigravity 实操排障手册](https://docs.google.com/document/d/e/2PACX-1vTlWPWnX-pEGHx4OX0MgG1m1O2TvV0PlPo6-yi8Kkk_1teqLUNlDCBekBLhLAzKiMEkJ15SrV8nMRvR/pub)
+- **全球 AI 订阅比价与免费额度重置工具索引（双语）**：[2026-2027 Global AI Subscription Price Index & Free Quota Reset Tools](https://docs.google.com/document/d/e/2PACX-1vS5xNQwcw2Ey0FaG3kVnpX1sbgugSHS3hGr4SwZmkHz7bh7M5zf44AXay516OB0A7jeJP1vi5iF53EV/pub)
+
 ## 双语深度指南 / Bilingual guides
 
 - 2026-12-26: [ChatGPT Plus / Pro 套餐、发票及 Session JSON 安全排查 / Plans, invoices and session errors](guides/2026-12-26-chatgpt-pro-plus-invoice-session-json.md) · [JSON](articles-feed/2026-12-26-chatgpt-pro-plus-invoice-session-json.json) · [FAQ #1](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide/issues/1)
