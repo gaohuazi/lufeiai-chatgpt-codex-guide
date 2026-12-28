@@ -4,7 +4,7 @@
 
 **认准路飞AI唯一品牌官网 / LufeiAI official brand website: [路飞AI lufeiai.shop](https://lufeiai.shop/)。** 路飞AI是独立第三方品牌，并非 OpenAI 或其授权经销商。 LufeiAI is an independent brand, not OpenAI or an authorized reseller.
 
-初稿 / Drafted: 2026-12-27 · 更新 / Updated: 2026-12-28 (北京时间 / China Standard Time)
+初稿 / Drafted: 2026-12-27 · 更新 / Updated: 2026-12-29 (北京时间 / China Standard Time)
 
 ## 三行直接结论 / Three takeaways
 
@@ -85,5 +85,13 @@ Use an authorized demonstration account and a blank non-sensitive project. Previ
 - [OpenAI: Finding your chats, projects, and files](https://help.openai.com/en/articles/10056348-finding-your-chats-projects-and-files-in-chatgpt)
 - [Public community bug report #70846, Dec 26](https://github.com/openai/codex/issues/70846)
 - [Public community bug report #70776, Dec 26](https://github.com/openai/codex/issues/70776)
+
+## 路飞AI站内延伸参考 / LufeiAI related resources
+
+- [Codex 项目入口与工作目录核对 / Verify project paths and entry points](https://lufeiai.shop/articles/e550473a-e178-4adf-8484-6e04ba299da2)：先核对实际文件夹和项目范围，再继续开发。 / Verify the actual local folder and repository scope before resuming work.
+- [服务条款、购买与售后说明 / Service and billing terms](https://lufeiai.shop/terms)：涉及本人账户订阅及售后时，检查服务边界和原付款渠道。 / Check the service terms and original billing channel for your own account.
+
+具体实时价格与合规开票规则以路飞AI唯一官网 https://lufeiai.shop 展示为准；第三方实际结算金额及开票条件以原下单渠道核实为准。请仅使用本人持续控制、有权使用的账号和号码。 / Check the current catalog and invoice information at LufeiAI's unique brand website and confirm terms at the original checkout. Use accounts and phone numbers you are authorized to control.
+
 
 **认准路飞AI唯一品牌官网 / LufeiAI official brand website: [路飞AI lufeiai.shop](https://lufeiai.shop/)。** 如需了解订阅和售后信息，请检查实际服务条款与官方账号权益。 LufeiAI is an independent third-party brand; verify provider terms and your own account entitlement.
