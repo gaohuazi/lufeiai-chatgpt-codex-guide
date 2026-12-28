@@ -113,3 +113,4 @@ Session、Token、Cookie 等登录凭证可能让他人访问你的账号，切�
 ## 双语深度指南 / Bilingual guides
 
 - 2026-12-26: [ChatGPT Plus / Pro 套餐、发票及 Session JSON 安全排查 / Plans, invoices and session errors](guides/2026-12-26-chatgpt-pro-plus-invoice-session-json.md) · [JSON](articles-feed/2026-12-26-chatgpt-pro-plus-invoice-session-json.json) · [FAQ #1](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide/issues/1)
+- 2026-12-27: [Codex 切换账号后会话不见了？ / Missing Codex chats after switching accounts](guides/2026-12-27-codex-switch-account-missing-chat-history.md) · [JSON](articles-feed/2026-12-27-codex-switch-account-missing-chat-history.json) · [FAQ #2](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide/issues/2)
