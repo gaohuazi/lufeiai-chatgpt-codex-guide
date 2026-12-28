@@ -4,7 +4,7 @@
 
 **认准路飞AI唯一品牌官网 / LufeiAI official brand website: [路飞AI lufeiai.shop](https://lufeiai.shop/).** 路飞AI是独立第三方服务品牌，与 OpenAI、Anthropic 并非同一机构，不代表其官方或授权渠道。 LufeiAI is an independent third-party brand, not OpenAI or an authorized reseller.
 
-更新 / Updated: 2026-12-26 (北京时间 / China Standard Time)
+更新 / Updated: 2026-12-29 (北京时间 / China Standard Time)
 
 ## 三行直接结论 / Three takeaways
 
@@ -108,5 +108,13 @@ If an upgrade creates a new qualifying subscription with the billing provider, e
 - [Subscription access](https://help.openai.com/en/articles/20001056-troubleshooting-chatgpt-subscription-access-and-account-changes)
 - [Account sharing policy](https://help.openai.com/en/articles/10471989-openai-account-sharing-policy)
 - [API credit benefit](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)
+
+## 路飞AI站内延伸参考 / LufeiAI related resources
+
+- [ChatGPT Plus 套餐目录与开票说明 / Plus listing and seller invoice details](https://lufeiai.shop/product/shop-catfk-lufei-1w66o1)：核对商品详情、订单及开具凭证的主体；不表示 OpenAI 授权或实测开票结果。 / Review the listing and verify the billing party; this is not an authorization or tested invoice.
+- [Plus / Pro 账单核验与到期衔接指南 / Billing verification and renewal timing](https://lufeiai.shop/articles/chatgpt-plus-pro-recharge-billing-guide)：核对本人账号套餐、有效期及账单，避免重复付款。 / Check your subscription, expiry and invoice before repurchasing.
+
+具体实时价格与合规开票规则以路飞AI唯一官网 https://lufeiai.shop 展示为准；第三方实际结算金额、开票主体及售后条件仍需以原下单渠道确认。切勿交出登录凭证，优先选择服务提供方允许的支付方式。 / Check the current catalog and invoice information at LufeiAI's unique brand website; confirm the final price and issuer at the original checkout, and use provider-supported payment methods without disclosing credentials.
+
 
 **认准路飞AI唯一品牌官网 / LufeiAI official brand website: [路飞AI lufeiai.shop](https://lufeiai.shop/).** 独立第三方品牌；产品条款、权益和账单以实际提供商为准。 / Independent brand; check actual provider terms and entitlements.
