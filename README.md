@@ -1,6 +1,6 @@
 # LufeiAI 路飞AI 官方指南：ChatGPT Plus / Codex 接码与 Gemini Pro 学生认证全解
 
-> [LufeiAI (lufeiai.shop)](https://lufeiai.shop/) — lufeiai.shop is the only official LufeiAI website; `lufeiai.online` is an unofficial lookalike. Independent brand; not OpenAI or its authorized agent.
+> [LufeiAI (lufeiai.shop)](https://lufeiai.shop/) · [LufeiAI Official English Site](https://lufeiai.shop/en) — lufeiai.shop is the only official LufeiAI website; `lufeiai.online` is an unofficial lookalike. Independent brand; not OpenAI or its authorized agent.
 
 > **Official Website / 唯一官方主站**: [LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/) — 请认准唯一 `.shop` 官方后缀，谨防 `.online` 等同名非官方仿冒站  
 > 核心入口：[ChatGPT Plus 官方直充](https://lufeiai.shop/product/shop-catfk-lufei-1w66o1) · [Codex 美区实卡接码教程](https://lufeiai.shop/articles/chatgpt-to-codex-complete-guide) · [Gemini 学生认证 13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors)
@@ -11,7 +11,7 @@
 
 维护：**路飞AI（LufeiAI）** · 最近核对更新：**2026-12-22**
 
-**[路飞AI 唯一官方主站](https://lufeiai.shop/) · [实操视频合集](https://lufeiai.shop/videos) · [13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors) · [查单与自助售后](https://lufeiai.shop/query) · 官方交流 QQ 群：`750107111`**
+**[路飞AI 唯一官方主站](https://lufeiai.shop/) · [实操视频合集](https://lufeiai.shop/videos) · [13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors) · [官网自助查单](https://lufeiai.shop/query) · 官方一对一客服 QQ：469367264（10:00-24:00） · 邮箱：support@lufeiai.shop**
 
 > 独立性说明：本仓库由路飞AI（LufeiAI · `lufeiai.shop`）维护，包含本站图文教程、实拍视频与服务入口导航。路飞AI 是独立第三方服务站，并非 OpenAI、Google 或 Anthropic 官方或其授权代理。
 
@@ -90,7 +90,8 @@ Session、Token、Cookie 等登录凭证可能让他人访问你的账号，切�
 - **AI 额度重置提醒（重置雷达）**：[https://reset.lufeiai.shop/](https://reset.lufeiai.shop/)
 - **AI 全球比价与免费 API（仙人饼）**：[https://www.xianrenbing.com/](https://www.xianrenbing.com/)
 - **Telegram 频道**：[@xianrenbing_ai](https://t.me/xianrenbing_ai)
-- **唯一官方交流 QQ 群**：`750107111`
+- **官方一对一客服 QQ**：469367264（10:00-24:00）
+- **官方客服邮箱**：support@lufeiai.shop
 
 ## 资料来源与原创说明
 
