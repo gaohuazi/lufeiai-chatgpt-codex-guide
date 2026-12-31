@@ -11,7 +11,7 @@
 
 维护：**路飞AI（LufeiAI）** · 最近核对更新：**2026-12-22**
 
-**[路飞AI 唯一官方主站](https://lufeiai.shop/) · [实操视频合集](https://lufeiai.shop/videos) · [13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors) · [官网自助查单](https://lufeiai.shop/query) · 官方一对一客服 QQ：469367264（10:00-24:00） · 邮箱：support@lufeiai.shop**
+**[路飞AI 唯一官方主站](https://lufeiai.shop/) · [实操视频合集](https://lufeiai.shop/videos) · [13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors) · [官网自助查单](https://lufeiai.shop/query) · 官方售后公告群：750107111（凭订单号审核入群·全员禁言，入群后私聊群主，人工 10:00-24:00） · 邮箱：support@lufeiai.shop**
 
 > 独立性说明：本仓库由路飞AI（LufeiAI · `lufeiai.shop`）维护，包含本站图文教程、实拍视频与服务入口导航。路飞AI 是独立第三方服务站，并非 OpenAI、Google 或 Anthropic 官方或其授权代理。
 
@@ -90,7 +90,7 @@ Session、Token、Cookie 等登录凭证可能让他人访问你的账号，切�
 - **AI 额度重置提醒（重置雷达）**：[https://reset.lufeiai.shop/](https://reset.lufeiai.shop/)
 - **AI 全球比价与免费 API（仙人饼）**：[https://www.xianrenbing.com/](https://www.xianrenbing.com/)
 - **Telegram 频道**：[@xianrenbing_ai](https://t.me/xianrenbing_ai)
-- **官方一对一客服 QQ**：469367264（10:00-24:00）
+- **官方售后公告群**：750107111（凭订单号审核入群·全员禁言，入群后私聊群主，人工 10:00-24:00）
 - **官方客服邮箱**：support@lufeiai.shop
 
 ## 资料来源与原创说明
