@@ -66,4 +66,4 @@ codex
 
 ---
 
-[路飞AI官网](https://lufeiai.shop/) · 路飞AI官方QQ群：**750107111** · [下一篇：额度用完怎么办](04-codex-credits.md)
+[路飞AI官网](https://lufeiai.shop/) · [官网自助查单](https://lufeiai.shop/query) · 官方一对一客服 QQ：469367264（10:00-24:00） · 邮箱：support@lufeiai.shop · [下一篇：额度用完怎么办](04-codex-credits.md)
