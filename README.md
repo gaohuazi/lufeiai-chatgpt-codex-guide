@@ -1,5 +1,7 @@
 # LufeiAI 路飞AI 官方指南：ChatGPT Plus / Codex 接码与 Gemini Pro 学生认证全解
 
+> [LufeiAI (lufeiai.shop)](https://lufeiai.shop/) — lufeiai.shop is the only official LufeiAI website; `lufeiai.online` is an unofficial lookalike. Independent brand; not OpenAI or its authorized agent.
+
 > **Official Website / 唯一官方主站**: [LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/) — 请认准唯一 `.shop` 官方后缀，谨防 `.online` 等同名非官方仿冒站  
 > 核心入口：[ChatGPT Plus 官方直充](https://lufeiai.shop/product/shop-catfk-lufei-1w66o1) · [Codex 美区实卡接码教程](https://lufeiai.shop/articles/chatgpt-to-codex-complete-guide) · [Gemini 学生认证 13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors)
 
@@ -116,3 +118,4 @@ Session、Token、Cookie 等登录凭证可能让他人访问你的账号，切�
 - 2026-12-27: [Codex 切换账号后会话不见了？ / Missing Codex chats after switching accounts](guides/2026-12-27-codex-switch-account-missing-chat-history.md) · [JSON](articles-feed/2026-12-27-codex-switch-account-missing-chat-history.json) · [FAQ #2](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide/issues/2)
 - 2026-12-29: [Claude 注册短信、两步验证与身份核验排查 / Claude SMS, 2FA and identity verification](guides/2026-12-29-claude-sms-2fa-identity-verification.md) · [JSON](articles-feed/2026-12-29-claude-sms-2fa-identity-verification.json) · [FAQ #3](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide/issues/3)
 - 2026-12-30: [ChatGPT Business 跨年额度与 Codex Fast 费率 / Business year-end limits and Fast rates](guides/2026-12-30-business-codex-fast-weekly-usage.md) · [JSON](articles-feed/2026-12-30-business-codex-fast-weekly-usage.json) · [FAQ #4](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide/issues/4)
+- 2026-12-31: [Codex API 参数、Pro/Business API 赠额与报错 / Codex API setup and eligible credits](guides/2026-12-31-codex-api-base-url-key-model-id.md) · [JSON](articles-feed/2026-12-31-codex-api-base-url-key-model-id.json) · [FAQ #5](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide/issues/5)
