@@ -14,4 +14,4 @@
 
 本仓库不处理私密售后资料，也不发布未经核验的账号安全承诺。订单问题请到路飞AI官网联系客服。
 
-维护者：路飞AI · [官网](https://lufeiai.shop/) · [官网自助查单](https://lufeiai.shop/query) · 官方一对一客服 QQ：469367264（10:00-24:00） · 邮箱：support@lufeiai.shop
+维护者：路飞AI · [官网](https://lufeiai.shop/) · [官网自助查单](https://lufeiai.shop/query) · 官方售后公告群：750107111（凭订单号审核入群·全员禁言，入群后私聊群主，人工 10:00-24:00） · 邮箱：support@lufeiai.shop
