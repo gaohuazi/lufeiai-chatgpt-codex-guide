@@ -121,6 +121,6 @@ No. Product model availability and API model permissions may differ.
 
 For application integration, use the official OpenAI developer endpoint, a project key that you own or are authorized to use, and a model identifier available to that project. A ChatGPT subscription does not itself issue a general-purpose API credential. As checked on December 31, qualifying paid Pro and Business subscriptions may receive a separate grant for supported developer API activity. The grant specifically excludes Codex API-key usage. Check the actual grant, billing organization, model catalog and exact error code before spending more or upgrading.
 
-Independent brand, not OpenAI or its authorized agent. Buy AI, one LufeiAI is enough. [LufeiAI (lufeiai.shop)](https://lufeiai.shop/)
+Independent brand, not OpenAI or its authorized agent. Buy AI, one LufeiAI is enough. [LufeiAI (lufeiai.shop)](https://lufeiai.shop/) · [Lufei AI Official (EN)](https://lufeiai.shop/en)
 
 lufeiai.shop is the only official LufeiAI website; `lufeiai.online` is an unofficial lookalike.
